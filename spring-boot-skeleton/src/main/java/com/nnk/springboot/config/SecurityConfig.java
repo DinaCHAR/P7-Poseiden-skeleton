@@ -30,6 +30,8 @@ public class SecurityConfig {
     public SecurityFilterChain filterChain(HttpSecurity http) throws Exception {
         http
             .authorizeHttpRequests((auth) -> auth
+            	// Autoriser les endpoints REST API pour Postman sans authentification
+                .requestMatchers("/api/**").permitAll()
                 // Routes publiques accessibles sans authentification
                 .requestMatchers("/", "/home", "/css/**", "/js/**").permitAll()
                 .requestMatchers("/login", "/app/login").permitAll()
