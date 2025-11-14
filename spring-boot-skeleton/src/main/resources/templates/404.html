@@ -34,7 +34,7 @@
 							<p class="text-muted">
 								Logged in as: <strong sec:authentication="name"></strong>
 							</p>
-							<form th:action="@{/app/logout}" method="POST" class="d-inline">
+							<form th:action="@{/logout}" method="post" class="d-inline">
 								<input type="submit" value="Logout"
 									class="btn btn-sm btn-outline-danger" />
 							</form>
